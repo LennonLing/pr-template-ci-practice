@@ -1,0 +1,12 @@
+{
+  "name": "intro-practice",
+  "version": "0.0.1",
+  "private": true,
+  "description": "导论课动手版的 Node 小项目：只为给最小 CI 提供一条 npm test",
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}
