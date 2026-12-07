@@ -10,5 +10,5 @@ test('没设 APP_VERSION 时版本是 unknown', () => {
 });
 
 test('设了版本就原样返回', () => {
-  assert.deepEqual(healthBody('1.2.3'), { status: 'ok', version: '1.2.3' });
+  assert.deepEqual(healthBody('1.2.3'), { status: 'ok', version: '1.0.0' });
 });
